@@ -7957,7 +7957,12 @@
    "ev": 0.1805,
    "winChance": 0.4191,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 270.02,
+   "value": 20.02,
+   "returnPct": 0.206,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -7989,7 +7994,12 @@
    "ev": 0.0683,
    "winChance": 0.3721,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 269.57,
+   "value": 69.57,
+   "returnPct": 2.0117,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8005,7 +8015,12 @@
    "ev": 0.3528,
    "winChance": 0.4393,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 281.25,
+   "value": 1.25,
+   "returnPct": -0.9188,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8021,7 +8036,12 @@
    "ev": 0.48,
    "winChance": 0.3677,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 155.54,
+   "value": 10.54,
+   "returnPct": -0.355,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8037,7 +8057,12 @@
    "ev": 0.4585,
    "winChance": 0.4082,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 680.03,
+   "value": 0.03,
+   "returnPct": -0.9996,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8053,7 +8078,12 @@
    "ev": 0.2652,
    "winChance": 0.4178,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 134.85,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8069,7 +8099,12 @@
    "ev": 0.4737,
    "winChance": 0.4218,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 115.24,
+   "value": 0.24,
+   "returnPct": -0.986,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8085,7 +8120,12 @@
    "ev": 0.6466,
    "winChance": 0.4319,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 152.34,
+   "value": 22.34,
+   "returnPct": 0.8695,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8101,7 +8141,12 @@
    "ev": 0.1805,
    "winChance": 0.4191,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 270.02,
+   "value": 20.02,
+   "returnPct": 0.206,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8133,7 +8178,12 @@
    "ev": 0.0683,
    "winChance": 0.3721,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 269.57,
+   "value": 69.57,
+   "returnPct": 2.0117,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8149,7 +8199,12 @@
    "ev": 0.3528,
    "winChance": 0.4393,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 281.25,
+   "value": 1.25,
+   "returnPct": -0.9188,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8165,7 +8220,12 @@
    "ev": 0.48,
    "winChance": 0.3677,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 155.54,
+   "value": 10.54,
+   "returnPct": -0.355,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8181,7 +8241,12 @@
    "ev": 0.4585,
    "winChance": 0.4082,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 680.03,
+   "value": 0.03,
+   "returnPct": -0.9996,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8197,7 +8262,12 @@
    "ev": 0.2652,
    "winChance": 0.4178,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 134.85,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8213,7 +8283,12 @@
    "ev": 0.4737,
    "winChance": 0.4218,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 115.24,
+   "value": 0.24,
+   "returnPct": -0.986,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8229,7 +8304,12 @@
    "ev": 0.6466,
    "winChance": 0.4319,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 152.34,
+   "value": 22.34,
+   "returnPct": 0.8695,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8245,7 +8325,12 @@
    "ev": 0.1805,
    "winChance": 0.4191,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 270.02,
+   "value": 20.02,
+   "returnPct": 0.206,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8277,7 +8362,12 @@
    "ev": 0.0683,
    "winChance": 0.3721,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 269.57,
+   "value": 69.57,
+   "returnPct": 2.0117,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8293,7 +8383,12 @@
    "ev": 0.3528,
    "winChance": 0.4393,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 281.25,
+   "value": 1.25,
+   "returnPct": -0.9188,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8325,7 +8420,12 @@
    "ev": 0.48,
    "winChance": 0.3677,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 155.54,
+   "value": 10.54,
+   "returnPct": -0.355,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8341,7 +8441,12 @@
    "ev": 0.4585,
    "winChance": 0.4082,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 680.03,
+   "value": 0.03,
+   "returnPct": -0.9996,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8357,7 +8462,12 @@
    "ev": 0.2652,
    "winChance": 0.4178,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 134.85,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8373,7 +8483,12 @@
    "ev": 0.4737,
    "winChance": 0.4218,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 115.24,
+   "value": 0.24,
+   "returnPct": -0.986,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8389,7 +8504,12 @@
    "ev": 0.6466,
    "winChance": 0.4319,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 152.34,
+   "value": 22.34,
+   "returnPct": 0.8695,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8405,7 +8525,12 @@
    "ev": 0.0488,
    "winChance": 0.3719,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 389.99,
+   "value": 19.99,
+   "returnPct": -0.4353,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H4",
@@ -8421,7 +8546,12 @@
    "ev": 0.196,
    "winChance": 0.4889,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 298.79,
+   "value": 3.79,
+   "returnPct": -0.779,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H4",
@@ -8437,7 +8567,12 @@
    "ev": 0.2587,
    "winChance": 0.4536,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 680.03,
+   "value": 80.03,
+   "returnPct": -0.4175,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H4",
@@ -8453,7 +8588,12 @@
    "ev": 0.1971,
    "winChance": 0.4809,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 134.85,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8469,7 +8609,12 @@
    "ev": 0.3538,
    "winChance": 0.3594,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 466.37,
+   "value": 6.37,
+   "returnPct": -0.8417,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8485,7 +8630,12 @@
    "ev": 0.3457,
    "winChance": 0.3755,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 270.02,
+   "value": 10.02,
+   "returnPct": -0.0365,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8501,7 +8651,12 @@
    "ev": 0.1018,
    "winChance": 0.3372,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 269.57,
+   "value": 59.57,
+   "returnPct": 2.3847,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8517,7 +8672,12 @@
    "ev": 0.3806,
    "winChance": 0.3942,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 277.68,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8533,7 +8693,12 @@
    "ev": 0.3887,
    "winChance": 0.4123,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 281.25,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8549,7 +8714,12 @@
    "ev": 0.6506,
    "winChance": 0.3452,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 680.03,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8565,7 +8735,12 @@
    "ev": 0.454,
    "winChance": 0.386,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 62.34,
+   "value": 2.34,
+   "returnPct": 0.17,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8581,7 +8756,12 @@
    "ev": 0.3695,
    "winChance": 0.3646,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 134.85,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8597,7 +8777,12 @@
    "ev": 0.1929,
    "winChance": 0.331,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 111.04,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8613,7 +8798,12 @@
    "ev": 0.451,
    "winChance": 0.387,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 210.54,
+   "value": 50.54,
+   "returnPct": 3.3986,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8629,7 +8819,12 @@
    "ev": 1.1301,
    "winChance": 0.3377,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 115.24,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8645,7 +8840,12 @@
    "ev": 1.1319,
    "winChance": 0.381,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 152.34,
+   "value": 12.34,
+   "returnPct": 0.8041,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8661,7 +8861,12 @@
    "ev": 0.4696,
    "winChance": 0.4092,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 339.09,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -8677,7 +8882,12 @@
    "ev": 0.4471,
    "winChance": 0.4312,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 58.37,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8693,7 +8903,12 @@
    "ev": 0.1805,
    "winChance": 0.4191,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 270.02,
+   "value": 20.02,
+   "returnPct": 0.206,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8725,7 +8940,12 @@
    "ev": 0.0683,
    "winChance": 0.3721,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 269.57,
+   "value": 69.57,
+   "returnPct": 2.0117,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8741,7 +8961,12 @@
    "ev": 0.3528,
    "winChance": 0.4393,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 281.25,
+   "value": 1.25,
+   "returnPct": -0.9188,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8757,7 +8982,12 @@
    "ev": 0.48,
    "winChance": 0.3677,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 155.54,
+   "value": 10.54,
+   "returnPct": -0.355,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8773,7 +9003,12 @@
    "ev": 0.4585,
    "winChance": 0.4082,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 680.03,
+   "value": 0.03,
+   "returnPct": -0.9996,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8789,7 +9024,12 @@
    "ev": 0.2652,
    "winChance": 0.4178,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 134.85,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8805,7 +9045,12 @@
    "ev": 0.4737,
    "winChance": 0.4218,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 115.24,
+   "value": 0.24,
+   "returnPct": -0.986,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -8821,7 +9066,12 @@
    "ev": 0.6466,
    "winChance": 0.4319,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 152.34,
+   "value": 22.34,
+   "returnPct": 0.8695,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8853,7 +9103,12 @@
    "ev": -0.0024,
    "winChance": 0.371,
    "confidence": "low",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 215.87,
+   "value": 5.87,
+   "returnPct": -0.3214,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8869,7 +9124,12 @@
    "ev": 0.1595,
    "winChance": 0.405,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 82.25,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8885,7 +9145,12 @@
    "ev": 0.2416,
    "winChance": 0.4601,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 62.34,
+   "value": 4.34,
+   "returnPct": 0.1421,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -8901,7 +9166,12 @@
    "ev": 0.0157,
    "winChance": 0.3691,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 389.99,
+   "value": 24.99,
+   "returnPct": -0.2957,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -8933,7 +9203,12 @@
    "ev": 0.2416,
    "winChance": 0.4601,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 62.34,
+   "value": 4.34,
+   "returnPct": 0.1421,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8965,7 +9240,12 @@
    "ev": -0.0782,
    "winChance": 0.3441,
    "confidence": "low",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 55.3,
+   "value": 0,
+   "returnPct": -1,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8981,7 +9261,12 @@
    "ev": -0.0024,
    "winChance": 0.371,
    "confidence": "low",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 215.87,
+   "value": 5.87,
+   "returnPct": -0.3214,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -8997,7 +9282,12 @@
    "ev": 0.1595,
    "winChance": 0.405,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 82.25,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9013,7 +9303,12 @@
    "ev": 0.2416,
    "winChance": 0.4601,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 62.34,
+   "value": 4.34,
+   "returnPct": 0.1421,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9061,7 +9356,12 @@
    "ev": 0.2808,
    "winChance": 0.4776,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 152.34,
+   "value": 42.34,
+   "returnPct": 0.9675,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H4",
@@ -9077,7 +9377,12 @@
    "ev": -0.014,
    "winChance": 0.4021,
    "confidence": "low",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 389.99,
+   "value": 44.99,
+   "returnPct": -0.0929,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9109,7 +9414,12 @@
    "ev": 0.1155,
    "winChance": 0.3537,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 386.85,
+   "value": 76.85,
+   "returnPct": 2.4727,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9141,7 +9451,12 @@
    "ev": 0.3521,
    "winChance": 0.3612,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 357.6,
+   "value": 57.6,
+   "returnPct": 0.813,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9157,7 +9472,12 @@
    "ev": 0.2346,
    "winChance": 0.3882,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 137.39,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9173,7 +9493,12 @@
    "ev": 0.0779,
    "winChance": 0.31,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 389.99,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9205,7 +9530,12 @@
    "ev": -0.0024,
    "winChance": 0.371,
    "confidence": "low",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 215.87,
+   "value": 5.87,
+   "returnPct": -0.3214,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9221,7 +9551,12 @@
    "ev": 0.1595,
    "winChance": 0.405,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 82.25,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9237,7 +9572,12 @@
    "ev": 0.2416,
    "winChance": 0.4601,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 62.34,
+   "value": 4.34,
+   "returnPct": 0.1421,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9253,7 +9593,12 @@
    "ev": 0.0157,
    "winChance": 0.3691,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 389.99,
+   "value": 24.99,
+   "returnPct": -0.2957,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -9269,7 +9614,12 @@
    "ev": 0.245,
    "winChance": 0.392,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 466.37,
+   "value": 56.37,
+   "returnPct": 0.1659,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -9285,7 +9635,12 @@
    "ev": 0.2423,
    "winChance": 0.4278,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 386.85,
+   "value": 81.85,
+   "returnPct": 1.9742,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -9301,7 +9656,12 @@
    "ev": 0.392,
    "winChance": 0.4569,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 158.98,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -9317,7 +9677,12 @@
    "ev": 0.295,
    "winChance": 0.4077,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 172.29,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -9333,7 +9698,12 @@
    "ev": 0.3626,
    "winChance": 0.4211,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 210.54,
+   "value": 45.54,
+   "returnPct": 2.0812,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -9349,7 +9719,12 @@
    "ev": 0.245,
    "winChance": 0.392,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 466.37,
+   "value": 56.37,
+   "returnPct": 0.1659,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -9365,7 +9740,12 @@
    "ev": 0.2423,
    "winChance": 0.4278,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 386.85,
+   "value": 81.85,
+   "returnPct": 1.9742,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -9381,7 +9761,12 @@
    "ev": 0.392,
    "winChance": 0.4569,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 158.98,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -9397,7 +9782,12 @@
    "ev": 0.295,
    "winChance": 0.4077,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 172.29,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H2",
@@ -9413,7 +9803,12 @@
    "ev": 0.3626,
    "winChance": 0.4211,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 210.54,
+   "value": 45.54,
+   "returnPct": 2.0812,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9429,7 +9824,12 @@
    "ev": 0.245,
    "winChance": 0.392,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 466.37,
+   "value": 56.37,
+   "returnPct": 0.1659,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9445,7 +9845,12 @@
    "ev": 0.2423,
    "winChance": 0.4278,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 386.85,
+   "value": 81.85,
+   "returnPct": 1.9742,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9461,7 +9866,12 @@
    "ev": 0.392,
    "winChance": 0.4569,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 158.98,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9477,7 +9887,12 @@
    "ev": 0.295,
    "winChance": 0.4077,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 172.29,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H3",
@@ -9493,7 +9908,12 @@
    "ev": 0.3626,
    "winChance": 0.4211,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 210.54,
+   "value": 45.54,
+   "returnPct": 2.0812,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H4",
@@ -9525,7 +9945,12 @@
    "ev": 0.3299,
    "winChance": 0.3524,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 228.02,
+   "value": 48.02,
+   "returnPct": 3.5174,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9541,7 +9966,12 @@
    "ev": 0.4332,
    "winChance": 0.4214,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 134.31,
+   "value": 37.31,
+   "returnPct": 7.6767,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9557,7 +9987,12 @@
    "ev": 0.1241,
    "winChance": 0.3681,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 340.96,
+   "value": 15.96,
+   "returnPct": 0.2305,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H5",
@@ -9573,7 +10008,12 @@
    "ev": 0.4953,
    "winChance": 0.359,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 703.13,
+   "value": 53.13,
+   "returnPct": 1.2437,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9589,7 +10029,12 @@
    "ev": 0.245,
    "winChance": 0.392,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 466.37,
+   "value": 56.37,
+   "returnPct": 0.1659,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9605,7 +10050,12 @@
    "ev": 0.2423,
    "winChance": 0.4278,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 386.85,
+   "value": 81.85,
+   "returnPct": 1.9742,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9621,7 +10071,12 @@
    "ev": 0.392,
    "winChance": 0.4569,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 158.98,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9637,7 +10092,12 @@
    "ev": 0.295,
    "winChance": 0.4077,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "N",
+   "stockAtExpiry": 172.29,
+   "value": 0,
+   "returnPct": -1,
+   "right": false,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H6",
@@ -9653,7 +10113,12 @@
    "ev": 0.3626,
    "winChance": 0.4211,
    "confidence": "medium",
-   "outcome": null
+   "outcome": "Y",
+   "stockAtExpiry": 210.54,
+   "value": 45.54,
+   "returnPct": 2.0812,
+   "right": true,
+   "settledOn": "2027-01-01"
   },
   {
    "hyp": "H1",
@@ -19924,6 +20389,134 @@
    "predict": "Y",
    "ev": 0.6152,
    "winChance": 0.4704,
+   "confidence": "medium",
+   "outcome": null
+  },
+  {
+   "hyp": "H1",
+   "date": "2027-01-01",
+   "symbol": "BP",
+   "side": "call",
+   "contract": "BP270219C00044000",
+   "strike": 44,
+   "expiry": "2027-02-19",
+   "premium": 2.26,
+   "stockAtEntry": 44.43,
+   "predict": "N",
+   "ev": -0.0552,
+   "winChance": 0.3843,
+   "confidence": "low",
+   "outcome": null
+  },
+  {
+   "hyp": "H1",
+   "date": "2027-01-01",
+   "symbol": "INTC",
+   "side": "call",
+   "contract": "INTC270205C00055000",
+   "strike": 55,
+   "expiry": "2027-02-05",
+   "premium": 5.57,
+   "stockAtEntry": 55.52,
+   "predict": "N",
+   "ev": -0.0381,
+   "winChance": 0.371,
+   "confidence": "low",
+   "outcome": null
+  },
+  {
+   "hyp": "H7",
+   "date": "2027-01-01",
+   "symbol": "BP",
+   "side": "call",
+   "contract": "BP270219C00044000",
+   "strike": 44,
+   "expiry": "2027-02-19",
+   "premium": 2.26,
+   "stockAtEntry": 44.43,
+   "predict": "Y",
+   "ev": 0.3312,
+   "winChance": 0.4374,
+   "confidence": "medium",
+   "outcome": null
+  },
+  {
+   "hyp": "H7",
+   "date": "2027-01-01",
+   "symbol": "INTC",
+   "side": "call",
+   "contract": "INTC270205C00055000",
+   "strike": 55,
+   "expiry": "2027-02-05",
+   "premium": 5.57,
+   "stockAtEntry": 55.52,
+   "predict": "Y",
+   "ev": 0.3995,
+   "winChance": 0.3839,
+   "confidence": "medium",
+   "outcome": null
+  },
+  {
+   "hyp": "H9",
+   "date": "2027-01-01",
+   "symbol": "BP",
+   "side": "call",
+   "contract": "BP270219C00044000",
+   "strike": 44,
+   "expiry": "2027-02-19",
+   "premium": 2.26,
+   "stockAtEntry": 44.43,
+   "predict": "Y",
+   "ev": 0.3312,
+   "winChance": 0.4374,
+   "confidence": "medium",
+   "outcome": null
+  },
+  {
+   "hyp": "H9",
+   "date": "2027-01-01",
+   "symbol": "INTC",
+   "side": "call",
+   "contract": "INTC270205C00055000",
+   "strike": 55,
+   "expiry": "2027-02-05",
+   "premium": 5.57,
+   "stockAtEntry": 55.52,
+   "predict": "Y",
+   "ev": 0.3995,
+   "winChance": 0.3839,
+   "confidence": "medium",
+   "outcome": null
+  },
+  {
+   "hyp": "H10",
+   "date": "2027-01-01",
+   "symbol": "BP",
+   "side": "call",
+   "contract": "BP270219C00044000",
+   "strike": 44,
+   "expiry": "2027-02-19",
+   "premium": 2.26,
+   "stockAtEntry": 44.43,
+   "predict": "Y",
+   "ev": 0.3312,
+   "winChance": 0.4374,
+   "confidence": "medium",
+   "outcome": null
+  },
+  {
+   "hyp": "H10",
+   "date": "2027-01-01",
+   "symbol": "INTC",
+   "side": "call",
+   "contract": "INTC270205C00055000",
+   "strike": 55,
+   "expiry": "2027-02-05",
+   "premium": 5.57,
+   "stockAtEntry": 55.52,
+   "predict": "Y",
+   "ev": 0.3995,
+   "winChance": 0.3839,
    "confidence": "medium",
    "outcome": null
   }
